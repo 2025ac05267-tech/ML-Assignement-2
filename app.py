@@ -54,7 +54,7 @@ needs_scaling = artifacts["needs_scaling"]
 
 st.title("Breast Cancer Classification — Model Demo")
 st.caption(
-    "Assignment 2 · Machine Learning · M.Tech (AIML/DSE), BITS Pilani WILP  \n"
+    "Assignment 2 · Machine Learning · M.Tech (AI/ML), BITS Pilani WILP  \n"
     "Dataset: Breast Cancer Wisconsin (Diagnostic) — UCI ML Repository  \n"
     "Models are defined in model/*.py and trained live in this session — no pickled files are used."
 )
