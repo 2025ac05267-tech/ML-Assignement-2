@@ -120,6 +120,7 @@ streamlit run app.py
 
 > **TODO:** Deploy on https://streamlit.io/cloud (New App → select this repo →
 > branch `main` → main file `app.py` → Deploy) and paste the live link here.
+## Link 'https://ml-assignement-2-2tzyl2ihcwwark6t6dqsro.streamlit.app'
 
 ## Streamlit App Features
 
